@@ -1,0 +1,110 @@
+[
+  {
+    "id": "3rjx-4hx9",
+    "owner_id": "ikwz-m2v4",
+    "tableauthor_id": "ikwz-m2v4",
+    "name": "Solar Projects Service",
+    "description": "The Solar Projects service displays the location of solar projects, within The City of Calgary, which provide economic and climate resilience through renewable energy generation. This data was designed for use within the Sustainable Infrastructure - Solar Projects (Instant App) and was created for Environmental Risk and Resilience, Planning and Development Services, by Geospatial Business Solutions.",
+    "type": "interactive",
+    "tableauthor_type": "interactive",
+    "grants_type": "viewer",
+    "category": null,
+    "oid": 42774617,
+    "tags": null,
+    "flags": [
+      "default",
+      "ownerMayBeContacted",
+      "restorable",
+      "restorePossibleForType"
+    ],
+    "locked": false,
+    "rights": [
+      "read"
+    ],
+    "source": "Calgary Open Data",
+    "scraped_at": "2026-12-17T07:25:29.942490+00:00",
+    "dataset_url": "https://data.calgary.ca/d/3rjx-4hx9",
+    "api_url": "https://data.calgary.ca/resource/3rjx-4hx9.json",
+    "has_description": true,
+    "is_categorized": false,
+    "is_locked": false,
+    "is_readable": true,
+    "records_returned": 3,
+    "described_returned": 3,
+    "categorized_returned": 2,
+    "locked_returned": 0,
+    "readable_returned": 3
+  },
+  {
+    "id": "dtv7-4cca",
+    "owner_id": "ikwz-m2v4",
+    "tableauthor_id": "ikwz-m2v4",
+    "name": "Sustainable Infrastructure - Green Buildings",
+    "description": "The Green Buildings service displays the location of buildings, within The City of Calgary, which have verified sustainability outcomes and green building certification. This data was designed for use within the Sustainable Infrastructure - Green Buildings (Instant App) and was created for Environmental Risk and Resilience, Planning and Development Services, by Geospatial Business Solutions",
+    "type": "interactive",
+    "tableauthor_type": "interactive",
+    "grants_type": "viewer",
+    "category": "Environment",
+    "oid": 42771206,
+    "tags": null,
+    "flags": [
+      "default",
+      "ownerMayBeContacted",
+      "restorable",
+      "restorePossibleForType"
+    ],
+    "locked": false,
+    "rights": [
+      "read"
+    ],
+    "source": "Calgary Open Data",
+    "scraped_at": "2026-12-17T07:25:29.942539+00:00",
+    "dataset_url": "https://data.calgary.ca/d/dtv7-4cca",
+    "api_url": "https://data.calgary.ca/resource/dtv7-4cca.json",
+    "has_description": true,
+    "is_categorized": true,
+    "is_locked": false,
+    "is_readable": true,
+    "records_returned": 3,
+    "described_returned": 3,
+    "categorized_returned": 2,
+    "locked_returned": 0,
+    "readable_returned": 3
+  },
+  {
+    "id": "g9tt-m7s3",
+    "owner_id": "ikwz-m2v4",
+    "tableauthor_id": "ikwz-m2v4",
+    "name": "Parks inside the City of Calgary",
+    "description": "This dataset contains Parks inside the City of Calgary. The data represents Parks and Open Spaces (P&OS) BU site polygons that have been filtered to only show publicly accessible Park locations. This dataset contains Parks inside the City of Calgary. The data represents Parks and Open Spaces (P&OS) BU site polygons that have been filtered to only show publicly accessible Park locations.",
+    "type": "interactive",
+    "tableauthor_type": "interactive",
+    "grants_type": "viewer",
+    "category": "Recreation and Culture",
+    "oid": 42771182,
+    "tags": null,
+    "flags": [
+      "default",
+      "ownerMayBeContacted",
+      "restorable",
+      "restorePossibleForType"
+    ],
+    "locked": false,
+    "rights": [
+      "read"
+    ],
+    "source": "Calgary Open Data",
+    "scraped_at": "2026-12-17T07:25:29.942578+00:00",
+    "dataset_url": "https://data.calgary.ca/d/g9tt-m7s3",
+    "api_url": "https://data.calgary.ca/resource/g9tt-m7s3.json",
+    "has_description": true,
+    "is_categorized": true,
+    "is_locked": false,
+    "is_readable": true,
+    "records_returned": 3,
+    "described_returned": 3,
+    "categorized_returned": 2,
+    "locked_returned": 0,
+    "readable_returned": 3
+  }
+]

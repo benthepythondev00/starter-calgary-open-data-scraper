@@ -1,0 +1,50 @@
+# Calgary Open Data Scraper Starter
+
+> Zero-dependency Python and Node.js CLI starter for the Calgary Open Data Scraper Apify Actor. Returns Calgary Open Data catalogue records from data.calgary.ca as structured JSON rows with id, owner_id, tableauthor_id, name, description, type, tableauthor_type, grants_type, category, oid, tags, flags, locked, rights, source and scraped_at plus derived dataset_url, api_url, has_description, is_categorized, is_locked, is_readable and run totals.
+
+## Quick facts
+
+- Product: https://apify.com/benthepythondev/calgary-open-data-scraper
+- Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~calgary-open-data-scraper/run-sync-get-dataset-items
+- Auth: Authorization: Bearer $APIFY_TOKEN (free token at https://console.apify.com/settings/integrations)
+- Price on Free plan: $0.00005 Actor Start plus $0.0025 per result ($2.50 per 1,000 results); Bronze $0.00225; Silver $0.002125; Gold $0.002 ($2.00 per 1,000); Platinum $0.001875; Diamond $0.00175
+- Limits: maxResults is 1 to 1000 (Actor default 3), sent to the portal as the views endpoint limit parameter; the catalogue endpoint reported resultSetSize 10000 on 2026-12-17 and the Actor does not paginate
+- Query: optional case-insensitive filter applied to name, title, notes, description and id within the fetched slice
+- Source: reads https://data.calgary.ca/api/views.json?limit={maxResults}; public and keyless; no City of Calgary account or API key
+- Output: id, owner_id, tableauthor_id, name, description, type, tableauthor_type, grants_type, category, oid, tags, flags, locked, rights, source, scraped_at
+- Derived fields: dataset_url, api_url, has_description, is_categorized, is_locked, is_readable, records_returned, described_returned, categorized_returned, locked_returned, readable_returned
+- Terms: https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa (Open Calgary Terms of Use, commercial use permitted with source attribution)
+- Last verified: 2026-12-17 against live actor d1OnvHLm1Dp47ARt0, beta build 1.0.2 (9crRpeTchNWqolfrL), run yGXtSZfgokKJ5BcLY with dataset 0SqosFuyQ7SSismLh
+
+## Files
+
+- python/calgary_open_data_cli.py: Python 3.9+ CLI, zero dependencies
+- node/calgary_open_data_cli.mjs: Node.js 18+ CLI, zero dependencies
+- examples/sample-input.json: sample input
+- examples/sample-output.json: three real rows from live run yGXtSZfgokKJ5BcLY on 2026-12-17
+- skills/calgary-open-data-scraper-starter/SKILL.md: Agent Skill for coding assistants
+- schema/: input, dataset, output and actor snapshot JSON
+- docs/starter-research.md: live pricing, adjacent listings, source behavior and verification notes
+- tests/test_starter.py: offline unit tests
+
+## Example input
+
+{"maxResults":3}
+
+## Output fields
+
+id, owner_id, tableauthor_id, name, description, type, tableauthor_type, grants_type, category, oid, tags, flags, locked, rights, source, scraped_at. The starter adds dataset_url, api_url, has_description, is_categorized, is_locked, is_readable, records_returned, described_returned, categorized_returned, locked_returned and readable_returned.
+
+## Example commands
+
+python3 python/calgary_open_data_cli.py --query solar --max-results 20 --output datasets.json --csv datasets.csv
+node node/calgary_open_data_cli.mjs --query solar --max-results 20 --output datasets.json --csv datasets.csv
+python3 python/calgary_open_data_cli.py --dry-run
+
+## Cost rule
+
+The starter sends maxTotalChargeUsd equal to ceil(memory / 1024) * $0.00005 + maxResults * $0.0025 and requests memory=512. With the default maxResults=3 the worst-case cap is $0.00755; maxResults=20 caps at $0.05005; maxResults=1000 caps at $2.50005. Apify charges only for rows actually saved. Use --dry-run to inspect the request before spending.
+
+## Attribution
+
+Product: https://apify.com/benthepythondev/calgary-open-data-scraper. Data source: https://data.calgary.ca/ under https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa. Independent MIT-licensed starter, not an official City of Calgary, Socrata or Apify product. Preserve source, id and scraped_at when republishing.

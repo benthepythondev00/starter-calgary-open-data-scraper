@@ -1,0 +1,42 @@
+{
+  "actor": {
+    "id": "d1OnvHLm1Dp47ARt0",
+    "fullName": "benthepythondev/calgary-open-data-scraper",
+    "title": "Calgary Open Data Scraper",
+    "url": "https://apify.com/benthepythondev/calgary-open-data-scraper"
+  },
+  "pricing": {
+    "apify-actor-start": {
+      "FREE": 5e-05,
+      "BRONZE": 4.5e-05,
+      "SILVER": 4.25e-05,
+      "GOLD": 4e-05,
+      "PLATINUM": 3.75e-05,
+      "DIAMOND": 3.5e-05
+    },
+    "apify-default-dataset-item": {
+      "FREE": 0.0025,
+      "BRONZE": 0.00225,
+      "SILVER": 0.002125,
+      "GOLD": 0.002,
+      "PLATINUM": 0.001875,
+      "DIAMOND": 0.00175
+    }
+  },
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 300,
+    "memoryMbytes": 512
+  },
+  "sampleRun": {
+    "runId": "yGXtSZfgokKJ5BcLY",
+    "datasetId": "0SqosFuyQ7SSismLh",
+    "startedAt": "2026-12-17T07:25:26.824Z",
+    "finishedAt": "2026-12-17T07:25:30.262Z",
+    "status": "SUCCEEDED",
+    "buildId": "9crRpeTchNWqolfrL",
+    "buildNumber": "1.0.2",
+    "rows": 3
+  },
+  "verifiedAt": "2026-12-17"
+}

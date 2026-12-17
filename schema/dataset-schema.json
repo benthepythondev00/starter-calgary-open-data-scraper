@@ -1,0 +1,97 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "overview": {
+      "title": "Result results",
+      "transformation": {
+        "fields": [
+          "id",
+          "owner_id",
+          "tableauthor_id",
+          "name",
+          "description",
+          "type",
+          "tableauthor_type",
+          "grants_type",
+          "category",
+          "oid",
+          "tags",
+          "flags",
+          "locked",
+          "rights",
+          "source",
+          "scraped_at"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "id": {
+            "label": "Id",
+            "format": "text"
+          },
+          "owner_id": {
+            "label": "Owner Id",
+            "format": "text"
+          },
+          "tableauthor_id": {
+            "label": "Tableauthor Id",
+            "format": "text"
+          },
+          "name": {
+            "label": "Name",
+            "format": "text"
+          },
+          "description": {
+            "label": "Description",
+            "format": "text"
+          },
+          "type": {
+            "label": "Type",
+            "format": "text"
+          },
+          "tableauthor_type": {
+            "label": "Tableauthor Type",
+            "format": "text"
+          },
+          "grants_type": {
+            "label": "Grants Type",
+            "format": "text"
+          },
+          "category": {
+            "label": "Category",
+            "format": "text"
+          },
+          "oid": {
+            "label": "Oid",
+            "format": "text"
+          },
+          "tags": {
+            "label": "Tags",
+            "format": "text"
+          },
+          "flags": {
+            "label": "Flags",
+            "format": "text"
+          },
+          "locked": {
+            "label": "Locked",
+            "format": "text"
+          },
+          "rights": {
+            "label": "Rights",
+            "format": "text"
+          },
+          "source": {
+            "label": "Source",
+            "format": "text"
+          },
+          "scraped_at": {
+            "label": "Scraped At",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}
